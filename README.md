@@ -1,4 +1,4 @@
-## Hi there 👋
+Dec 12, 2022
 
 <!--
 **ban-heesoo/ban-heesoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
